@@ -3,8 +3,8 @@
     "discord-ticket-organizer@lucaspaiva.local": {
       "updates": [
         {
-          "version": "4.0.2",
-          "update_link": "https://github.com/lukaop/sigma-tickets/raw/refs/heads/main/4e942e6520944a4d9cbf-4.0.2.xpi"
+          "version": "4.0.3",
+          "update_link": "https://github.com/lukaop/sigma-tickets/raw/refs/heads/main/4e942e6520944a4d9cbf-4.0.3.xpi"
         }
       ]
     }
